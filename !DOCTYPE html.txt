@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+      <title>CS2 Серверы (КС2) | yooma.su</title>
+      <meta name="description" content="Игровые сервера в CS2 (КС2): AWP, PUBLIC, ARENA, JAIL, MANIAC, DM, RETAKE. Играй в Counter Strike 2 на серверах Юмасу. Серверы со скинченджером Counter Strike 2 с низким пингом. ЕКБ и Москва">
+      <meta name="keywords" content="юмасу, кс2 сервера, серверы cs go, паблик сервера, мониторинг серверов, паблики кс 2, cs2 серверы, yooma.su, сайт для кс, кс 2 серваки, кс го 2 сервера, сервер кс, паблик на кс2, cybershoke, public, паблик, awp, авп, jail, deathrun, retake, minigames, battlepass, clans, скины, со скинами, арена, сайт для кс">
+      <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=0, viewport-fit=cover">
+      <meta property="og:image" content="https://yooma.su/assets/img/Ogimage.png">
+      <meta charset="UTF-8">
+      <meta http-equiv="Content-Language" content="ru">
+
+      <script type="application/ld+json">
+          {
+              "@context": "https://schema.org",
+              "@type": "Website",
+              "name": "CS2 Серверы - yooma.su",
+              "url": "https://yooma.su",
+              "description": "Игровые сервера в CS2 (КС2): AWP, PUBLIC, ARENA, JAIL, MANIAC, DM, RETAKE. Играй в Counter Strike 2 на серверах Юмасу. Серверы со скинченджером Counter Strike 2",
+              "potentialAction": {
+                  "@type": "SearchAction",
+                  "target": "https://yooma.su/search?q={search_term_string}",
+                  "query-input": "required name=search_term_string"
+              }
+          }
+      </script>
+
+      <link rel="canonical" href="https://yooma.su">
+<!--      <link rel="stylesheet" id="theme-style" href="./src/assets/main.css">-->
+
+      <script type="text/javascript" src="https://widget.cloudpayments.ru/bundles/cloudpayments.js"></script>
+      <link rel="icon" href="/assets/icon/Favicon.ico">
+
+
+      <!-- CONFETTI PAGE -->
+<!--      <script type="text/javascript">-->
+<!--          !function(){-->
+<!--              var e=document.createElement("script");-->
+<!--              e.type="text/javascript";-->
+<!--              e.async=!0;-->
+<!--              e.src="https://run.confettipage.com/here.js";-->
+<!--              e.setAttribute("data-trigger", "custom");-->
+<!--              e.setAttribute("data-confetticode", "U2FsdGVkX19fDr7Sg2fcZ1B4+USOX44qFYiUr7Nm/V6HnUKgRWfs1ryDQq6zmMMzemNnupB9wC/YYbN5nZP2r/uRvQX2/q8zxsm17drlEoObPlM39EXnJlFJ7HcYBhDni+VwYjdTMybZAbp/LZU8PSs1wWLXGGcC8MLnak8P3ukzp3EG3T/0AkqzcBZnlxhTITwKGTQVyeqcOBKOm1zQyi615aFX4rFdnqabnFlnKcqLIEHokCPREycfSe7JotCRr25kNe+vnqMt98V4X2YKeXYPbM75PXjTIYbbkosUHMRC9HaYiLm56mJOBDFY+Yhg14d3V0667K/PaloSpOE0ej2mnyLc+tUHIViRUqy1hBKyvPEgifluSA7R1+RcYxeoYN5gdTYSV+chJ4HajNPwvHWuR6mKYGT/JDwsj3z7we+1Yw2Uh2gpuVGbE224Jz5KHvhCItibVyDRMRSw5mDsyWm6JQ+Rb/89OsxOXvlM5FYhrlA6NrEsyk7gWKbNjLnpmSomiFITeKJylYkEuBfdEivaYFgSwZ1PfQNGcetcVc0sAlHeOjdGUz93kRn99jEbweFDNYVklPUC7+2aUIK0hjSkJZRoVVv18fWvfCfdlotJHXEjeXGI5O+xVXXQkKdblqvSTJcFEBswFJUHbrZn8+RpZFEqjSGaqKoEVcp2owUN8NO4m5b9MGP7AvkIzM7SCq1e2IDF3LirQOhjBO/CCLhs19UnPpizDuD/PS4pAgzqA56Ckir8pg5yTBER4MZx");-->
+<!--              document.getElementsByTagName("head")[0].appendChild(e);-->
+<!--          }();-->
+<!--      </script>-->
+
+      <!--      CARROT QUEST-->
+      <script type="text/javascript">
+          !function(){function t(t,e){return function(){window.carrotquestasync.push(t,arguments)}}if("undefined"==typeof carrotquest){var e=document.createElement("script");e.type="text/javascript",e.async=!0,e.src="https://cdn.carrotquest.app/api.min.js",document.getElementsByTagName("head")[0].appendChild(e),window.carrotquest={},window.carrotquestasync=[],carrotquest.settings={};for(var n=["connect","track","identify","auth","onReady","addCallback","removeCallback","trackMessageInteraction"],a=0;a<n.length;a++)carrotquest[n[a]]=t(n[a])}}(),carrotquest.connect("61394-c4edea6f6a38a5a8b6790e4b38");
+      </script>
+
+<!--      YANDEX METRIKA-->
+      <script type="text/javascript" >
+          (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+              m[i].l=1*new Date();
+              for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+              k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+          (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+          ym(96036306, "init", {
+              clickmap:true,
+              trackLinks:true,
+              accurateTrackBounce:true,
+              webvisor:true
+          });
+      </script>
+    <script type="module" crossorigin src="/assets/index-BCkg-xhy.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-TifG5Gk-.css">
+  </head>
+  <noscript>
+      <div>
+          <img src="https://mc.yandex.ru/watch/96036306" style="position:absolute; left:-9999px;" alt="" />
+      </div>
+  </noscript>
+  <body id="root">
+  </body>
+</html>
